@@ -1,0 +1,86 @@
+[
+  {
+    "title": "视频与声音",
+    "key": "art-image-video-audio",
+    "count": 32,
+    "url": "https://github.com/muse-skill-collection/muse-skills-collection/releases/download/v1.0.0/muse-skills-art-image-video-audio-20261122.zip",
+    "items": [
+      [
+        "storyboard-previsualization",
+        "把脚本排成逐镜故事板，提前发现缺镜。",
+        "V03"
+      ],
+      [
+        "cinematic-shot-direction",
+        "用景别、机位和运动安排观众的注意力。",
+        "V01"
+      ],
+      [
+        "character-design-continuity",
+        "统一原创角色的外观，检查多镜头差异。",
+        "V04"
+      ],
+      [
+        "sound-design-foley",
+        "按动作安排拟音、环境声和声音过渡。",
+        "V07"
+      ]
+    ]
+  },
+  {
+    "title": "内容与社媒",
+    "key": "social-media-and-content",
+    "count": 34,
+    "url": "https://github.com/muse-skill-collection/muse-skills-collection/releases/download/v1.0.0/muse-skills-social-media-and-content-20261122.zip",
+    "items": [
+      [
+        "cn-content-matrix",
+        "把同一主题改写成不同中文平台的稿件。包内未附原检查脚本。",
+        "C04"
+      ],
+      [
+        "ai-video-to-shorts-repurposing-engine",
+        "把长内容重编为独立竖屏短片。",
+        "V09"
+      ],
+      [
+        "thumbnail-design",
+        "设计手机上也能看清的单焦点视频封面。",
+        "C02"
+      ],
+      [
+        "viral-reverse-engineering",
+        "从高表现内容中提取可验证的假设。",
+        "C06"
+      ]
+    ]
+  },
+  {
+    "title": "研究与文档",
+    "key": "knowledge-and-formats",
+    "count": 35,
+    "url": "https://github.com/muse-skill-collection/muse-skills-collection/releases/download/v1.0.0/muse-skills-knowledge-and-formats-20261122.zip",
+    "items": [
+      [
+        "content-research-writer",
+        "先查材料、建提纲，再把出处补到正文里。",
+        "R01"
+      ],
+      [
+        "doc-coauthoring",
+        "分轮整理报告、提案和决策文档。",
+        "R04"
+      ],
+      [
+        "csv-data-summarizer",
+        "检查数据分布和异常项。原分析脚本未打包，自动作图需另备环境。",
+        "C06"
+      ],
+      [
+        "humanizer",
+        "删除模板化语气，保留作者语气与事实边界。",
+        "C03"
+      ]
+    ]
+  }
+]

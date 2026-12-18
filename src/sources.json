@@ -1,0 +1,156 @@
+{
+  "builtin": {
+    "key": "builtin",
+    "group": "官方使用说明",
+    "name": "Muse 内置技能",
+    "url": "https://www.meta.com/help/superintelligence/2797651547267109/",
+    "desc": "用日常语言提出任务，Muse 会按需选择内置能力。本项目的编号只用于查找手册内容。"
+  },
+  "files": {
+    "key": "files",
+    "group": "官方使用说明",
+    "name": "文件与附件",
+    "url": "https://www.meta.com/help/superintelligence/2074655449783957/",
+    "desc": "支持上传 Markdown、PDF、CSV、XLSX 等。把本手册作为附件，明确告诉 Muse 要读哪个编号。"
+  },
+  "schedule": {
+    "key": "schedule",
+    "group": "官方使用说明",
+    "name": "提醒与周期任务",
+    "url": "https://www.meta.com/help/superintelligence/1484325780075655/",
+    "desc": "按需创建、列出、修改或取消任务。建议写清时区，并核对下次执行时间。"
+  },
+  "demo": {
+    "key": "demo",
+    "group": "官方视频指南",
+    "name": "Muse Video 2 功能说明",
+    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+    "desc": "官方说明单段最长 30 秒，支持同步声音、组合多段和修改。实际可用功能以账号为准。"
+  },
+  "video": {
+    "key": "video",
+    "group": "官方视频指南",
+    "name": "视频提示词手册",
+    "url": "https://dev.meta.ai/docs/skills/muse-video-2-guide.md",
+    "desc": "先读参考素材分工、对话、画面文字与续写章节。复杂动作可按约 10 秒试排，这是制作建议。"
+  },
+  "image": {
+    "key": "image",
+    "group": "官方视频指南",
+    "name": "图片与参考图手册",
+    "url": "https://dev.meta.ai/docs/skills/image-generation.md",
+    "desc": "适合做关键帧和参考图，区分风格、主体和构图。开发者文档里的接口参数按需参考。"
+  },
+  "ad": {
+    "key": "ad",
+    "group": "官方视频指南",
+    "name": "单图产品广告案例",
+    "url": "https://dev.meta.ai/docs/cookbook/single-image-product-ad",
+    "desc": "看原图、产品多角度参考、开场和收尾关键帧怎样各司其职。实际拍摄时避免杜撰产品背面。"
+  },
+  "character": {
+    "key": "character",
+    "group": "官方视频指南",
+    "name": "多镜头角色一致性",
+    "url": "https://dev.meta.ai/docs/cookbook/keep-characters-on-model",
+    "desc": "学习如何分别准备角色设定图，再保留前段、续写有问题的结尾。"
+  },
+  "explain": {
+    "key": "explain",
+    "group": "官方视频指南",
+    "name": "分阶段解说动画",
+    "url": "https://dev.meta.ai/docs/cookbook/animate-an-explainer",
+    "desc": "适合流程和教学片。按阶段拆出关键画面，让每一步转变都看得清。"
+  },
+  "edit": {
+    "key": "edit",
+    "group": "官方视频指南",
+    "name": "多轮局部修图",
+    "url": "https://dev.meta.ai/docs/cookbook/precise-multi-turn-edit",
+    "desc": "参考帧局部修改时使用，每轮只改一个地方。这里讲的是图片编辑。"
+  },
+  "gallery": {
+    "key": "gallery",
+    "group": "官方视频指南",
+    "name": "官方样片与提示词",
+    "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+    "desc": "对照官方示例观察镜头、动作与声音的写法，估计自己的素材还缺什么。"
+  },
+  "six": {
+    "key": "six",
+    "group": "社区视频资源",
+    "name": "中文六段式视频模板",
+    "url": "https://github.com/masonmosen/muse-video-prompt-skill/blob/master/references/prompt-template.md",
+    "desc": "入门先看。复制需要的结构即可，自动抽帧另需 FFmpeg 等工具。时长按当前账号能力设置。"
+  },
+  "board": {
+    "key": "board",
+    "group": "社区视频资源",
+    "name": "广告与故事板策划",
+    "url": "https://github.com/LuoJiangYong/muse-video-skill/blob/main/SKILL.md",
+    "desc": "适合剧本、分镜表与声音设计。完整流程引用同仓库的参考文档。"
+  },
+  "director": {
+    "key": "director",
+    "group": "社区视频资源",
+    "name": "参考片拆解与镜头检查",
+    "url": "https://github.com/dichenxiang/muse-video-prompt",
+    "desc": "先用导演问答和首尾帧检查。逐帧分析依赖本地工具，自动生成涉及第三方服务。"
+  },
+  "animation": {
+    "key": "animation",
+    "group": "社区视频资源",
+    "name": "原创动画八场示例",
+    "url": "https://github.com/sonlovinbot-team/Muse-animated-short-film/blob/main/examples/the-last-lantern/FLOW.md",
+    "desc": "越南语实例，可让 Muse 用中文梳理角色、场景和音画衔接。合成环节需要额外工具。"
+  },
+  "xhs": {
+    "key": "xhs",
+    "group": "运营与研究资源",
+    "name": "小红书创作流程",
+    "url": "https://github.com/davidai1024/xhs-skills",
+    "desc": "优先看 xhs-title 和 xhs-writing。借用选题、标题和正文自检步骤，原仓库面向 Codex。"
+  },
+  "topic": {
+    "key": "topic",
+    "group": "运营与研究资源",
+    "name": "小红书选题方法",
+    "url": "https://github.com/Xiangyu-CAS/xiaohongshu-ops-skill/blob/main/references/xhs-topic-ideation.md",
+    "desc": "先看从用户需求和账号定位筛选题的步骤。平台数据不可读时，用你提供的评论或样本。"
+  },
+  "nook": {
+    "key": "nook",
+    "group": "运营与研究资源",
+    "name": "公众号与短内容工作流",
+    "url": "https://github.com/captain-nook/nook_skills",
+    "desc": "优先读 nook-wechat-writer 和 nook-short。把一份素材转成文章或一周内容计划。"
+  },
+  "social": {
+    "key": "social",
+    "group": "运营与研究资源",
+    "name": "多平台运营技能索引",
+    "url": "https://github.com/UnderleveledBuilder/awesome-social-media-skills",
+    "desc": "按平台筛选案例和方法。发布、抓取、统计类工具可能涉及外部账号或额外接口。"
+  },
+  "deep": {
+    "key": "deep",
+    "group": "运营与研究资源",
+    "name": "多来源研究方法",
+    "url": "https://github.com/thinkwee/OpenDot/blob/master/skills/deep-research/SKILL.md",
+    "desc": "借鉴拆问题、回原文、查冲突、结论旁附出处。原项目的工具名和文件路径不必照抄。"
+  },
+  "matrix": {
+    "key": "matrix",
+    "group": "运营与研究资源",
+    "name": "竞品对照表方法",
+    "url": "https://github.com/qike7777/skill-library/blob/main/skills/1-research-and-analysis/competitive-analysis/SKILL.md",
+    "desc": "用来确定横向比较维度与缺口。可让 Muse 直接回表格，跳过原工具的环境配置。"
+  },
+  "collection": {
+    "key": "collection",
+    "group": "社区合集",
+    "name": "Muse Skill Collection · 发布页",
+    "url": "https://github.com/muse-skill-collection/muse-skills-collection/releases",
+    "desc": "第三方 v1.0.0 共 10 个主题包。本项目从其中 3 包挑选了 12 个技能供参考，使用前检查 ATTRIBUTION.md、依赖和所需权限。"
+  }
+}

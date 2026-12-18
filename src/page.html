@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muse 中文技能库 · 20 个可复制的工作流</title>
+<meta name="description" content="为 Meta Muse 整理的 20 个中文工作流。视频分镜、内容改写、数据复盘和调研。选一张卡，改个示例，复制到对话里。非官方项目。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://degeninbtc.github.io/muse-skills/">
+<meta property="og:title" content="Muse 中文技能库 · 20 个可复制的工作流">
+<meta property="og:description" content="9 个视频创作、6 个内容运营、5 个调研流程。改写示例，复制到 Meta Muse 对话里。">
+<meta property="og:image" content="https://degeninbtc.github.io/muse-skills/assets/cover.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Muse 中文技能库，纸船与落叶的 15 秒分镜示例">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Muse 中文技能库 · 20 个可复制的工作流">
+<meta name="twitter:description" content="AI 视频、内容运营和调查研究。选择一个任务，修改示例，复制完整指令。">
+<meta name="twitter:image" content="https://degeninbtc.github.io/muse-skills/assets/cover.png">
+<meta name="twitter:image:alt" content="Muse 中文技能库，纸船与落叶的 15 秒分镜示例">
+<meta name="theme-color" content="#175a45">
+<style>
+:root{--ink:#1e332d;--muted:#62706a;--line:#dce3de;--accent:#155d48;--green:#e4f1e9;--paper:#fff;--bg:#f5f6f2;--soft:#f3f6f3;--v:#225d49;--c:#93441b;--r:#414d96}
+*{box-sizing:border-box}
+html{scroll-padding-top:16px}
+body{margin:0;font:15px/1.66 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+button,input,textarea{font:inherit;color:inherit}
+button,a{touch-action:manipulation;cursor:pointer;transition:background .18s,color .18s; -webkit-tap-highlight-color:transparent}
+button{border:0;background:none;padding:0}
+a{color:var(--accent);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration:underline}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #3c937a;outline-offset:3px}
+.wrap{width:min(1184px,94%);margin:auto}
+#head{background:white;border-bottom:1px solid var(--line)}
+.top,.brand,.actions,nav,.row,.line,.field,.tagline,.quicklinks{display:flex;align-items:center;gap:12px}
+.top{height:77px;justify-content:space-between}
+.brand{font-size:20px;letter-spacing:-.6px;font-weight:700;gap:10px;white-space:nowrap}
+.brand b{font-family:Georgia,serif;font-size:26px;letter-spacing:-1px}
+.logo{display:grid;place-items:center;width:37px;height:37px;border-radius:12px;background:#175a45}
+nav{align-self:stretch;gap:30px}
+nav button{color:var(--muted);font-size:15px;font-weight:550;position:relative}
+nav button[aria-current=true]{color:var(--accent);font-weight:700}
+nav button[aria-current=true]:after{content:"";position:absolute;width:100%;height:3px;background:var(--accent);bottom:-1px;left:0}
+nav button:hover,button.link:hover{color:#003626}
+.actions{gap:18px;font-size:14px}
+.actions a,.actions button{text-decoration:none;font-weight:550;white-space:nowrap}
+.btn,.link,.pill,.flag{display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.btn{font-weight:600;font-size:14px;border-radius:10px;background:var(--accent);color:white;padding:10px 17px;text-decoration:none}
+.btn:hover{background:#0c4736;text-decoration:none}
+.btn.white{background:white;border:1px solid var(--line);color:var(--ink);padding:8px 14px}
+.btn.white:hover,button.pill:hover{background:var(--soft)}
+.link{color:var(--accent);font-size:14px;font-weight:550}
+.link:hover{text-decoration:underline;text-underline-offset:4px}
+svg{flex-shrink:0}
+main{padding:28px 0 40px}
+.view[hidden]{display:none!important}
+#library{display:grid;grid-template-columns:342px minmax(0,1fr);gap:24px;align-items:start}
+.box{border-radius:19px;background:var(--paper);border:1px solid var(--line)}
+aside{position:sticky;top:16px;overflow:hidden;display:flex;flex-flow:column;max-height:calc(100dvh - 124px);min-height:485px}
+.filters{padding:19px 17px 12px}
+.field{width:100%;padding:9px 12px;gap:9px;background:#f6f7f4;border:1px solid #e4e8e3;border-radius:10px;color:var(--muted)}
+.field input{background:none;min-width:0;flex:1;border:0;outline:none;font-size:14px;color:var(--ink)}
+.field:focus-within{border-color:var(--accent)}
+#types{display:flex;justify-content:space-between;margin-top:15px;gap:2px}
+.pill{font-size:13px;padding:5px 10px;white-space:nowrap;color:var(--muted);border-radius:20px}
+.pill.active,.pill.active:hover{background:var(--ink);color:white}
+#list{padding:0 10px 16px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#cad7ce transparent}
+.listhead{font-size:12px;font-weight:600;letter-spacing:1px;color:var(--muted);padding:14px 12px 8px}
+.item{display:flex;gap:13px;align-items:center;border-radius:9px;width:100%;padding:11px 12px;text-align:left;line-height:1.5;font-weight:500;font-size:14px}
+.item:hover{background:#f6f8f4}
+.item.active{background:#e8f1eb;color:var(--accent);font-weight:650}
+.item.active:after{content:'›';margin-left:auto;font-size:19px;line-height:1}
+.code{font:600 12px/1.5 ui-monospace,Menlo,monospace;padding:2px 7px;background:#e9f4ec;color:var(--v);border-radius:5px;white-space:nowrap}
+.code.C{color:var(--c);background:#fff1e3}
+.code.R{color:var(--r);background:#eeeffc}
+.item.active .code{background:var(--accent);color:white}
+#detail{padding:28px 33px 26px;min-width:0}
+.tagline{justify-content:space-between;flex-wrap:wrap}
+.flag{color:var(--muted);font-size:13px;gap:10px}
+.fav{color:var(--muted);font-size:13px}
+.fav.saved{color:#91551d}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(25px,2.25vw,32px);line-height:1.37;letter-spacing:-.65px;margin:15px 0 7px}
+h2{font-size:20px;line-height:1.45}
+h3{font-size:16px;line-height:1.5}
+.dim,.empty,.sub{color:var(--muted)}
+.sub{font-size:14px}
+.inputbox{margin:22px 0 21px}
+.row{justify-content:space-between;flex-wrap:wrap}
+.row label,.row strong{font-size:15px;font-weight:650}
+.quicklinks{font-size:13px;gap:14px}
+.quicklinks button{font-size:13px}
+textarea{width:100%;display:block;border-radius:11px;border:1px solid #cbd9ce;resize:vertical;margin-top:9px;padding:13px 15px;line-height:1.75;font-size:15px;min-height:85px;background:#fbfcfa}
+textarea:focus{outline-color:var(--accent)}
+.hint{font-size:13px;color:var(--muted);margin-top:6px}
+ol{padding:0;margin:10px 0 19px;list-style:none;counter-reset:steps}
+ol li{position:relative;counter-increment:steps;padding-left:32px;line-height:1.78;font-size:15px;margin:10px 0}
+ol li:before{content:counter(steps);font-size:12px;position:absolute;left:0;top:3px;border-radius:7px;width:21px;line-height:21px;text-align:center;background:#edf2ed;color:#33634e;font-weight:700}
+.check{font-size:14px;color:#254f40;padding:13px 16px;border-radius:10px;background:#edf5ee;line-height:1.8}
+.check b{margin-right:10px}
+.bottom{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:21px 0 0}
+.bottom .btn{font-size:15px;padding:12px 21px}
+.small{font-size:13px}
+.refs{border-top:1px solid var(--line);padding-top:18px;margin-top:22px;color:var(--muted);display:flex;flex-wrap:wrap;font-size:13px;gap:6px 17px}
+.refs a{text-decoration:none}
+.refs a:hover{text-decoration:underline}
+details{font-size:14px;margin-top:15px}
+summary{cursor:pointer;color:var(--accent);font-weight:550}
+details p{margin-top:8px;line-height:1.9}
+#notice{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;border-radius:11px;box-shadow:0 4px 20px #1221271c;padding:12px 22px;z-index:5;font-size:14px;text-align:center;max-width:94vw;width:max-content}
+#notice:empty{display:none}
+.empty{padding:24px 14px;font-size:14px}
+footer{padding:8px 0 26px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.intro{padding:2px 0 21px}
+.intro h1{margin:0 0 9px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.panel{padding:23px;display:flex;flex-direction:column;align-items:stretch}
+.panel h2{margin-bottom:10px;font-size:20px}
+.line{flex-wrap:wrap;gap:8px;margin:12px 0 14px}
+.panel p{font-size:14px;line-height:1.85;margin-bottom:14px}
+.panel .btn{align-self:flex-start;margin-top:auto}
+.panel .hint{line-height:1.7}
+.note{padding:20px 24px;line-height:1.9;margin-top:20px;font-size:14px}
+.note h2{margin-bottom:8px;font-size:17px}
+.panel a.code,.panel button.code{font-size:13px;padding:3px 9px}
+.panel button.code:hover{outline:1px solid currentColor}
+.ext{border-top:1px solid var(--line);padding:12px 0;font-size:14px;line-height:1.75}
+.ext code{overflow-wrap:anywhere;font-size:13px;font-weight:600;color:var(--ink)}
+.ext .dim{margin-top:5px}
+.ext button{margin-right:5px}
+.set{padding-top:30px}
+.set h2{margin-bottom:14px}
+.listlinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.reference{padding:18px 21px;border-radius:13px}
+.reference a{font-weight:650;text-decoration:none;display:inline-block;margin-bottom:6px}
+.reference a:hover{text-decoration:underline}
+.reference p{font-size:14px}
+dialog{padding:25px;border-radius:15px;border:1px solid var(--line);width:min(600px,92%);color:var(--ink)}
+dialog::backdrop{background:#112e27aa}
+dialog textarea{height:42vh}
+#mobile-nav{display:none}
+@media(max-width:990px){#library{grid-template-columns:303px minmax(0,1fr);gap:16px}#detail{padding:25px 23px}.grid{gap:12px}.panel{padding:18px}.pill{padding:5px 8px}nav{gap:18px}.actions{gap:10px}.bottom{flex-wrap:wrap}}
+@media(max-width:790px){.wrap{width:92%}.top{height:auto;flex-wrap:wrap;gap:0;padding-top:15px}.actions{gap:12px}.actions button{font-size:13px}.actions .btn{font-size:13px;padding:7px 10px}.brand{font-size:17px;gap:7px}.brand b{font-size:22px}.logo{width:32px;height:32px}nav{order:3;width:100%;gap:26px;height:52px;margin-top:5px}nav button{font-size:14px}main{padding-top:17px}#library{grid-template-columns:1fr}aside{position:static;min-height:0;max-height:none}.filters{padding:14px 15px 10px}#types{margin-top:9px}.pill{padding:5px 12px}#list{max-height:208px;padding-bottom:9px}#detail{padding:21px 19px}.grid,.listlinks{grid-template-columns:1fr}.panel{padding:20px}#mobile-nav{display:inline-flex}.bottom .btn{width:100%}.bottom{gap:9px}.bottom .dim{font-size:12px}h1{font-size:24px}.box{border-radius:15px}.tagline{gap:8px}textarea{font-size:16px;min-height:126px}.item{font-size:15px;padding:10px 12px}.listhead{padding-top:5px}.actions .hide{display:none}.quicklinks{gap:12px}.inputbox{margin-top:17px}.note{padding:18px}.flag{gap:7px}footer{padding-bottom:20px}}
+@media(max-width:420px){.actions{gap:7px}.actions svg{display:none}.actions .btn{padding:7px 8px}.pill{padding:5px 8px}nav{gap:20px}.brand{font-size:16px}.tagline .fav{font-size:12px}}
+.github{font-size:14px}.top nav{align-items:stretch}.top nav button{display:flex;align-items:center}
+.introbar{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;font-weight:500;color:var(--muted);padding:0 2px 16px}
+.introbar strong{color:var(--ink);margin-right:9px}
+@media(max-width:790px){.github,.introbar span small{display:none}.introbar{font-size:13px;align-items:flex-start;gap:6px}.introbar strong{display:block}.introbar a{white-space:nowrap}.quicklinks{gap:10px}.top .brand{margin-right:3px}#detail .tagline{gap:8px}#detail .quicklinks{font-size:12px}.tagline button{font-size:12px}.hint{font-size:12px}#list{max-height:172px}}
+@media(max-width:390px){#detail .tagline{align-items:flex-start}#detail .tagline .quicklinks{width:100%;justify-content:space-between}nav{gap:20px}}
+</style>
+<header id="head"><div class="wrap top">
+<div class="brand"><span class="logo"><svg width="27" height="27" viewBox="0 0 30 30" fill="none" aria-hidden="true"><path d="M4 23V8l11 9L26 8v15" stroke="#e0f3cc" stroke-width="2.7" stroke-linejoin="round"/><path d="m4 5 11 9L26 5" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/></svg></span><span><b>Muse</b> 技能库</span></div>
+<nav aria-label="栏目"><button data-tab="library" aria-current="true">技能卡片</button><button data-tab="flow">组合用法</button><button data-tab="resources">精选资源</button></nav>
+<div class="actions"><a class="github" target="_blank" rel="noopener noreferrer" href="https://github.com/DegeninBtc/muse-skills">GitHub ↗</a><button class="link" id="download"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载<span class="hide">手册</span> .md</button><a class="btn white" target="_blank" rel="noopener noreferrer" href="https://muse.ai/">打开 Muse ↗</a></div>
+</div></header>
+<main class="wrap">
+<div class="introbar"><span><strong>20 个中文工作流 <small> · 非官方</small></strong>选一张卡，修改示例，复制到 Muse 对话里。</span><a href="https://github.com/DegeninBtc/muse-skills/releases/latest" target="_blank" rel="noopener noreferrer">离线下载 ↗</a></div>
+<section id="library" class="view"><aside class="box" id="side">
+<div class="filters"><label class="field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" placeholder="搜索技能、编号或平台" aria-label="搜索技能、编号或平台"></label><div id="types"></div></div>
+<div id="list"></div></aside>
+<article class="box" id="detail"></article></section>
+<section id="flow" class="view" hidden></section>
+<section id="resources" class="view" hidden></section>
+</main>
+<footer class="wrap"><span><a href="https://github.com/DegeninBtc/muse-skills" target="_blank" rel="noopener noreferrer">GitHub · DegeninBtc/muse-skills</a>　·　非官方项目</span><span>下载 HTML 可离线使用。输入在本页处理，刷新后清除。收藏保存在当前浏览器。</span></footer>
+<div id="notice" role="status" aria-live="polite"></div>
+<dialog id="manual"><div class="row"><strong>请手动复制以下内容</strong><button id="close" class="link">关闭</button></div><textarea readonly aria-label="待复制内容"></textarea></dialog>
+<script>
+const data=__DATA__;
+const {cards,flows,packs,sources,mdtext}=data;
+const el=id=>document.getElementById(id);
+const escapeText=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const byID=id=>cards.find(c=>c.id===id);
+let selected='V03',filter='A',drafts={},favorites=new Set(),timer;
+try{favorites=new Set(JSON.parse(localStorage.getItem('muse-library-favs1')||'[]').filter(byID))}catch{}
+const newTab='target="_blank" rel="noopener noreferrer"';
+const star=on=>'<svg width="17" height="17" viewBox="0 0 24 24" fill="'+(on?'currentColor':'none')+'" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="m12 3 2.8 5.8 6.4.9-4.6 4.5 1.1 6.4-5.7-3-5.7 3 1.1-6.4-4.6-4.5 6.4-.9Z"/></svg>';
+const copyIcon='<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h1"/></svg>';
+const badge=id=>'<span class="code '+id[0]+'">'+id+'</span>';
+const jump=id=>'<button class="code '+id[0]+'" title="'+escapeText(byID(id).name)+'" data-jump="'+id+'">'+id+'</button>';
+const source=k=>'<a '+newTab+' href="'+sources[k].url+'">'+escapeText(sources[k].name)+' ↗</a>';
+const toast=s=>{clearTimeout(timer);el('notice').textContent=s;timer=setTimeout(()=>el('notice').textContent='',2700)};
+async function copy(text,success='已复制完整指令，可粘贴到 Muse 对话中'){
+ let done=false;
+ try{await navigator.clipboard.writeText(text);done=true}catch{}
+ if(!done){let ta=document.createElement('textarea');ta.value=text;ta.style.cssText='position:fixed;top:0;opacity:0';document.body.append(ta);ta.select();try{done=document.execCommand('copy')}catch{}ta.remove()}
+ if(done) toast(success);
+ else{let d=el('manual'),area=d.querySelector('textarea');area.value=text;d.showModal();area.select()}
+}
+el('close').onclick=()=>el('manual').close();
+function show(tab){
+ if(!readingHash)writeRoute(tab==='library'?selected:tab);
+ document.querySelectorAll('.view').forEach(node=>node.hidden=node.id!==tab);
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.tab===tab)));
+ window.scrollTo(0,0);
+}
+function drawList(){
+ el('types').innerHTML=Object.entries({A:'全部',V:'视频',C:'运营',R:'调研',F:'收藏'}).map(([key,v])=>'<button class="pill '+(key===filter?'active':'')+'" data-cat="'+key+'" aria-pressed="'+(key===filter)+'">'+v+'</button>').join('');
+ let word=el('search').value.toLowerCase().trim(),last='',html='';
+ const matched=cards.filter(c=> (filter==='A'||filter===c.id[0]||filter==='F'&&favorites.has(c.id))&&[c.id,c.cat,c.slug,c.name,c.desc,c.need,c.example,c.body,...c.refs.map(k=>sources[k].name)].join(' ').toLowerCase().includes(word));
+ for(let c of matched){
+ if(last!==c.cat){last=c.cat;html+='<div class="listhead">'+c.cat+' &nbsp; '+matched.filter(v=>v.cat===last).length+'</div>'}
+ html+='<button data-id="'+c.id+'" class="item '+(c.id===selected?'active':'')+'" aria-pressed="'+(c.id===selected)+'">'+badge(c.id)+'<span>'+c.name+'</span></button>'}
+ el('list').innerHTML=html||'<div class="empty">'+(filter==='F'&&!favorites.size?'还没有收藏。点卡片右上角的星标添加。':'没有匹配的技能。可以试试“分镜”“小红书”或“竞品”。')+'</div>';
+ return matched;
+}
+function buildPrompt(c,task){return '请按以下流程完成「'+c.name+'」。\n我的任务：'+task+'\n\n'+c.body.split('\n').map((s,i)=>(i+1)+'. '+s).join('\n')+'\n\n交付前自检：'+c.check}
+function changeFilter(){
+ let results=drawList();el('list').scrollTop=0;
+ if(results.length&&!results.some(x=>x.id===selected)){selected=results[0].id;drawList();drawDetail();writeRoute(selected,true)}
+}
+function drawDetail(){
+ const c=byID(selected),saved=favorites.has(c.id);
+ const tips={'V03':'0–4 秒，低机位跟随纸船向右漂。4–9 秒，船头滑上卡在沟口的落叶，水流将叶柄顶离石缝。9–15 秒，俯拍落叶托船越过浅水洼。三段只保留雨声。','C06':'A 每千次播放有 40 次收藏，B 有 60 次。A 收藏总数更多，B 按指定指标表现更好。合计 128 ÷ 2800 × 1000 ≈ 45.71 次。样本不足以解释原因。','R03':'单次生成的片段和多段拼接成片应分开核查。Meta 的产品公告写明 Muse Video 2 单段最长 30 秒。它无法证明所有账号的免费额度，也没有保证角色永远一致。'};
+ el('detail').innerHTML='<div class="tagline"><span class="flag">'+badge(c.id)+c.cat+'</span><div class="quicklinks"><button id="mobile-nav" class="link">返回目录</button><button class="link" id="share">复制链接</button><button class="link fav '+(saved?'saved':'')+'" aria-pressed="'+saved+'" id="save">'+star(saved)+(saved?'已收藏':'收藏')+'</button></div></div><h1>'+c.name+'</h1><p class="dim">'+c.desc+'</p>'+
+ '<div class="inputbox"><div class="row"><label for="task">任务与素材</label><div class="quicklinks"><button id="example" class="link">恢复示例</button><button class="link" id="clear">清空</button></div></div><textarea id="task" rows="3" placeholder="'+escapeText(c.need)+'"></textarea><p class="hint">可改写示例。需要准备的材料包括'+c.need+'。</p></div>'+
+ '<div class="row"><strong>执行步骤</strong><span class="sub">随任务一起复制</span></div><ol>'+c.body.split('\n').map(s=>'<li>'+escapeText(s)+'</li>').join('')+'</ol>'+
+ '<div class="check"><b>验收</b>'+escapeText(c.check)+'</div>'+
+ (tips[c.id]?'<details><summary>查看示例结果</summary><p>'+tips[c.id]+'</p></details>':'')+
+ '<div class="bottom"><button class="btn" id="copy">'+copyIcon+'复制完整指令</button><span class="dim small">在 Muse 中粘贴，所需附件另行上传。</span></div>'+
+ '<div class="refs">延伸阅读 '+c.refs.map(source).join('')+'</div>';
+ let ta=el('task');ta.value=drafts[c.id]??c.example;ta.oninput=()=>drafts[c.id]=ta.value;
+ el('example').onclick=()=>{ta.value=c.example;ta.oninput();ta.focus()};
+ el('clear').onclick=()=>{ta.value='';ta.oninput();ta.focus()};
+ el('share').onclick=()=>copy('https://degeninbtc.github.io/muse-skills/#'+c.id,'已复制这张卡的公开链接，不含你的输入');
+ el('save').onclick=()=>{
+ if(favorites.has(c.id))favorites.delete(c.id);else favorites.add(c.id);
+ try{localStorage.setItem('muse-library-favs1',JSON.stringify([...favorites]))}catch{toast('当前浏览器仅在本页打开期间保留收藏')}
+ drawList();drawDetail();el('save').focus({preventScroll:true})
+ };
+ el('copy').onclick=()=>{if(!ta.value.trim()){toast('请填写任务或恢复示例');ta.focus();return}copy(buildPrompt(c,ta.value.trim()))};
+ el('mobile-nav').onclick=()=>el('side').scrollIntoView({block:'start'});
+}
+function select(id){
+ if(!readingHash)writeRoute(id);
+ selected=id;drawList();drawDetail();
+ if(matchMedia('(max-width:790px)').matches)el('detail').scrollIntoView({block:'start'});
+ else if(el('detail').getBoundingClientRect().top<10)el('detail').scrollIntoView({block:'start'});
+}
+function drawFlows(){
+ el('flow').innerHTML='<div class="intro"><h1>把技能连起来用</h1><p class="dim">点编号查看单项。复制组合指令时会带上完整流程，无需上传手册。请在发送前换成自己的任务。</p></div><div class="grid">'+flows.map((f,i)=>'<div class="panel box"><h2>'+f.name+'</h2><div class="line">'+f.ids.map(jump).join(' → ')+'</div><p class="dim">'+f.text+'</p><p>'+f.ask+'</p><button data-flow="'+i+'" class="btn">'+copyIcon+'复制组合指令</button></div>').join('')+'</div>'+
+ '<div class="box note"><h2>整套上传后，也可以只说编号</h2><p>点击上方“下载 .md”，把文件作为附件发给 Muse。'+source('files')+' 介绍了可读文件类型。编号是手册索引，不需要安装。</p><p>例如，“'+data.intro+'”</p><p>视频任务先出方案。看过提示词后，需要试拍时可以追加“按已确认的第一个镜头只生成一版，保留原始素材。当前账号若无法生成，请给我能复制到其他视频工具的提示词。”</p></div>';
+}
+function drawResources(){
+ let html='<div class="intro"><h1>第三方技能与官方指南</h1><p class="dim">从 '+source('collection')+' v1.0.0 的三个包中挑出 12 项。下方是包内目录名，编号可跳到配套的中文流程。</p></div><div class="grid">';
+ for(let p of packs) html+='<div class="panel box"><h2>'+p.title+'</h2><p class="hint">'+p.key+'</p>'+p.items.map(([n,d,i])=>'<div class="ext"><code>'+n+'</code><div class="dim">'+jump(i)+' '+d+'</div></div>').join('')+'<a '+newTab+' class="btn white" href="'+p.url+'">下载第三方原包 · '+p.count+' 项 ZIP ↗</a></div>';
+ html+='</div><div class="note box">上面的 ZIP 由社区维护，含未在 Muse 中试运行的内容。按需解压，先看 SKILL.md、授权与依赖。只想试用时，复制步骤到对话即可。下面的开发者案例可用来学习提示词，账号功能与额度以实际界面为准。</div>';
+ for(let g of [...new Set(Object.values(sources).map(s=>s.group))]){
+ if(g==='社区合集')continue;
+ html+='<section class="set"><h2>'+g+'</h2><div class="listlinks">'+Object.values(sources).filter(s=>s.group===g).map(s=>'<div class="box reference">'+source(s.key)+'<p class="dim">'+s.desc+'</p></div>').join('')+'</div></section>'}
+ el('resources').innerHTML=html;
+}
+el('search').oninput=changeFilter;
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ const d=b.dataset;
+ if(d.tab)show(d.tab);
+ if(d.cat){filter=d.cat;changeFilter()}
+ if(d.id)select(d.id);
+ if(d.jump){filter='A';el('search').value='';selected=d.jump;show('library');select(d.jump);const x=document.querySelector('.item.active');if(x)el('list').scrollTop=Math.max(0,x.offsetTop-el('list').offsetTop-80)}
+ if(d.flow!==undefined){
+ let f=flows[Number(d.flow)];
+ copy(f.ask+'\n只按上述要求依次执行，后续步骤所需素材尚未到位时，先交付已完成部分。\n\n'+f.ids.map(id=>{let c=byID(id);return c.id+' '+c.name+'\n'+c.body+'\n验收：'+c.check}).join('\n\n'))
+ }
+});
+el('download').onclick=()=>{
+ const url=URL.createObjectURL(new Blob([mdtext],{type:'text/markdown;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download='Muse-技能手册.md';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);
+};
+let readingHash=false;
+function writeRoute(id,replace=false){
+ if(location.hash==='#'+id)return;
+ try{history[replace?'replaceState':'pushState'](null,'','#'+id)}catch{}
+}
+function readRoute(){
+ readingHash=true;
+ try{
+  let hash=location.hash.slice(1),id=hash.toUpperCase();
+  if(hash==='flow'||hash==='resources'){show(hash);return}
+  filter='A';el('search').value='';selected=byID(id)?id:'V03';
+  show('library');drawList();drawDetail();
+  const active=document.querySelector('.item.active');
+  if(active&&byID(id))el('list').scrollTop=Math.max(0,active.offsetTop-el('list').offsetTop-58);
+  if(byID(id)&&matchMedia('(max-width:790px)').matches)el('detail').scrollIntoView({block:'start'});
+ }finally{readingHash=false}
+}
+window.addEventListener('hashchange',readRoute);
+drawFlows();drawResources();readRoute();
+</script>
+</html>
