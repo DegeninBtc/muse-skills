@@ -1,0 +1,156 @@
+{
+  "builtin": {
+    "key": "builtin",
+    "group": "Official help",
+    "name": "Built-in Muse skills",
+    "url": "https://www.meta.com/help/superintelligence/2797651547267109/",
+    "desc": "Describe your task in plain language and Muse will choose the built-in skills it needs. The IDs in this project help you find entries in the guide."
+  },
+  "files": {
+    "key": "files",
+    "group": "Official help",
+    "name": "Files and attachments",
+    "url": "https://www.meta.com/help/superintelligence/2074655449783957/",
+    "desc": "Muse accepts Markdown, PDF, CSV, and XLSX uploads, among other formats. Attach this guide and tell Muse which card ID to use."
+  },
+  "schedule": {
+    "key": "schedule",
+    "group": "Official help",
+    "name": "Reminders and recurring tasks",
+    "url": "https://www.meta.com/help/superintelligence/1484325780075655/",
+    "desc": "Create, list, edit, or cancel tasks as needed. Specify your time zone and confirm the next run time."
+  },
+  "demo": {
+    "key": "demo",
+    "group": "Official video guides",
+    "name": "Muse Video 2 features",
+    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+    "desc": "Meta describes clips of up to 30 seconds each, synchronized audio, multi-clip assembly, and editing. Check which features your account offers."
+  },
+  "video": {
+    "key": "video",
+    "group": "Official video guides",
+    "name": "Video prompting guide",
+    "url": "https://dev.meta.ai/docs/skills/muse-video-2-guide.md",
+    "desc": "Start with the sections on assigning roles to reference files, dialogue, on-screen text, and extending clips. For complex action, try planning roughly 10 seconds at a time."
+  },
+  "image": {
+    "key": "image",
+    "group": "Official video guides",
+    "name": "Images and visual references",
+    "url": "https://dev.meta.ai/docs/skills/image-generation.md",
+    "desc": "Learn how to use references for style, subject, and composition when creating keyframes. Consult the API parameters in the developer guide as needed."
+  },
+  "ad": {
+    "key": "ad",
+    "group": "Official video guides",
+    "name": "Product ad from one photo",
+    "url": "https://dev.meta.ai/docs/cookbook/single-image-product-ad",
+    "desc": "See how the original photo, multiple product angles, and opening and closing keyframes work together. Avoid inventing details on the back of the product."
+  },
+  "character": {
+    "key": "character",
+    "group": "Official video guides",
+    "name": "Character consistency across shots",
+    "url": "https://dev.meta.ai/docs/cookbook/keep-characters-on-model",
+    "desc": "Create a separate reference sheet for each character. Learn how to keep a good opening and regenerate a flawed ending."
+  },
+  "explain": {
+    "key": "explain",
+    "group": "Official video guides",
+    "name": "Step-by-step animation",
+    "url": "https://dev.meta.ai/docs/cookbook/animate-an-explainer",
+    "desc": "For tutorials and process videos, identify the key frames at each stage so viewers can see what changes."
+  },
+  "edit": {
+    "key": "edit",
+    "group": "Official video guides",
+    "name": "Targeted image edits",
+    "url": "https://dev.meta.ai/docs/cookbook/precise-multi-turn-edit",
+    "desc": "Refine a reference frame over several passes. Change one area of the image at a time."
+  },
+  "gallery": {
+    "key": "gallery",
+    "group": "Official video guides",
+    "name": "Official examples and prompts",
+    "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+    "desc": "See how Meta’s prompts describe shots, movement, and sound. Compare them with your material to identify anything missing."
+  },
+  "six": {
+    "key": "six",
+    "group": "Community video resources",
+    "name": "Six-part video template in Chinese",
+    "url": "https://github.com/masonmosen/muse-video-prompt-skill/blob/master/references/prompt-template.md",
+    "desc": "A useful starting point. Copy the sections you need and set the duration to suit your account. Automatic frame extraction requires tools such as FFmpeg."
+  },
+  "board": {
+    "key": "board",
+    "group": "Community video resources",
+    "name": "Ad planning and storyboards",
+    "url": "https://github.com/LuoJiangYong/muse-video-skill/blob/main/SKILL.md",
+    "desc": "Covers scripts, shot lists, and sound design. The full workflow uses reference documents in the same repository."
+  },
+  "director": {
+    "key": "director",
+    "group": "Community video resources",
+    "name": "Shot analysis and review",
+    "url": "https://github.com/dichenxiang/muse-video-prompt",
+    "desc": "Start with the director’s questions and compare the opening and closing frames. Frame-by-frame analysis uses local tools. Automated generation uses a third-party service."
+  },
+  "animation": {
+    "key": "animation",
+    "group": "Community video resources",
+    "name": "An eight-scene animated short",
+    "url": "https://github.com/sonlovinbot-team/Muse-animated-short-film/blob/main/examples/the-last-lantern/FLOW.md",
+    "desc": "This example is in Vietnamese. Ask Muse for an English breakdown of the characters, scenes, and transitions in picture and sound. Final assembly requires additional tools."
+  },
+  "xhs": {
+    "key": "xhs",
+    "group": "Content and research resources",
+    "name": "Writing for Xiaohongshu",
+    "url": "https://github.com/davidai1024/xhs-skills",
+    "desc": "Start with xhs-title and xhs-writing. Adapt the checks for topics, titles, and body copy. The original repository targets Codex."
+  },
+  "topic": {
+    "key": "topic",
+    "group": "Content and research resources",
+    "name": "Choosing Xiaohongshu topics",
+    "url": "https://github.com/Xiangyu-CAS/xiaohongshu-ops-skill/blob/main/references/xhs-topic-ideation.md",
+    "desc": "Filter ideas by audience needs and the focus of your account. If platform data is unavailable, supply your own comments or samples."
+  },
+  "nook": {
+    "key": "nook",
+    "group": "Content and research resources",
+    "name": "WeChat articles and short posts",
+    "url": "https://github.com/captain-nook/nook_skills",
+    "desc": "Start with nook-wechat-writer and nook-short to turn one set of source materials into an article or a week of posts."
+  },
+  "social": {
+    "key": "social",
+    "group": "Content and research resources",
+    "name": "Social media skills by platform",
+    "url": "https://github.com/UnderleveledBuilder/awesome-social-media-skills",
+    "desc": "Browse examples and methods by platform. Publishing, data collection, and analytics tools may require external accounts or additional APIs."
+  },
+  "deep": {
+    "key": "deep",
+    "group": "Content and research resources",
+    "name": "Research across sources",
+    "url": "https://github.com/thinkwee/OpenDot/blob/master/skills/deep-research/SKILL.md",
+    "desc": "Break down the question, read the original material, reconcile conflicting evidence, and cite each conclusion. Adapt the tool names and file paths to your setup."
+  },
+  "matrix": {
+    "key": "matrix",
+    "group": "Content and research resources",
+    "name": "Competitor comparison tables",
+    "url": "https://github.com/qike7777/skill-library/blob/main/skills/1-research-and-analysis/competitive-analysis/SKILL.md",
+    "desc": "Choose criteria for a side-by-side comparison and identify gaps. Ask Muse for a table directly to skip the original tool’s setup."
+  },
+  "collection": {
+    "key": "collection",
+    "group": "Community collection",
+    "name": "Muse Skill Collection releases",
+    "url": "https://github.com/muse-skill-collection/muse-skills-collection/releases",
+    "desc": "Version 1.0.0 of this third-party collection includes 10 themed packs. This guide highlights 12 skills from three of them. Check ATTRIBUTION.md, dependencies, and required permissions before use."
+  }
+}

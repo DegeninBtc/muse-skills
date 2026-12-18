@@ -1,23 +1,26 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="__LANG__">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Muse 中文技能库 · 20 个可复制的工作流</title>
-<meta name="description" content="为 Meta Muse 整理的 20 个中文工作流。视频分镜、内容改写、数据复盘和调研。选一张卡，改个示例，复制到对话里。非官方项目。">
+<title>__TITLE__</title>
+<meta name="description" content="__DESCRIPTION__">
+<link rel="alternate" hreflang="zh-CN" href="https://degeninbtc.github.io/muse-skills/?lang=zh">
+<link rel="alternate" hreflang="en" href="https://degeninbtc.github.io/muse-skills/en/">
+<link rel="alternate" hreflang="x-default" href="https://degeninbtc.github.io/muse-skills/">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:url" content="https://degeninbtc.github.io/muse-skills/">
-<meta property="og:title" content="Muse 中文技能库 · 20 个可复制的工作流">
-<meta property="og:description" content="9 个视频创作、6 个内容运营、5 个调研流程。改写示例，复制到 Meta Muse 对话里。">
-<meta property="og:image" content="https://degeninbtc.github.io/muse-skills/assets/cover.png">
+<meta property="og:locale" content="__LOCALE__">
+<meta property="og:url" content="__PAGE_URL__">
+<meta property="og:title" content="__TITLE__">
+<meta property="og:description" content="__SOCIAL__">
+<meta property="og:image" content="__COVER__">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
-<meta property="og:image:alt" content="Muse 中文技能库，纸船与落叶的 15 秒分镜示例">
+<meta property="og:image:alt" content="__ALT__">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Muse 中文技能库 · 20 个可复制的工作流">
-<meta name="twitter:description" content="AI 视频、内容运营和调查研究。选择一个任务，修改示例，复制完整指令。">
-<meta name="twitter:image" content="https://degeninbtc.github.io/muse-skills/assets/cover.png">
-<meta name="twitter:image:alt" content="Muse 中文技能库，纸船与落叶的 15 秒分镜示例">
+<meta name="twitter:title" content="__TITLE__">
+<meta name="twitter:description" content="__SOCIAL__">
+<meta name="twitter:image" content="__COVER__">
+<meta name="twitter:image:alt" content="__ALT__">
 <meta name="theme-color" content="#175a45">
 <style>
 :root{--ink:#1e332d;--muted:#62706a;--line:#dce3de;--accent:#155d48;--green:#e4f1e9;--paper:#fff;--bg:#f5f6f2;--soft:#f3f6f3;--v:#225d49;--c:#93441b;--r:#414d96}
@@ -147,27 +150,97 @@ dialog textarea{height:42vh}
 .introbar strong{color:var(--ink);margin-right:9px}
 @media(max-width:790px){.github,.introbar span small{display:none}.introbar{font-size:13px;align-items:flex-start;gap:6px}.introbar strong{display:block}.introbar a{white-space:nowrap}.quicklinks{gap:10px}.top .brand{margin-right:3px}#detail .tagline{gap:8px}#detail .quicklinks{font-size:12px}.tagline button{font-size:12px}.hint{font-size:12px}#list{max-height:172px}}
 @media(max-width:390px){#detail .tagline{align-items:flex-start}#detail .tagline .quicklinks{width:100%;justify-content:space-between}nav{gap:20px}}
+.languages{display:flex;align-items:center;border:1px solid #d6e2da;background:var(--soft);border-radius:10px;padding:3px;gap:2px}
+.languages button{font-size:13px;line-height:1.45;padding:5px 9px;color:var(--muted);border-radius:7px;min-height:30px}
+.languages button[aria-pressed=true]{background:var(--accent);color:white}
+.languages button:hover:not([aria-pressed=true]){background:#e2ece5;color:var(--ink)}
+:lang(en) body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+html[lang=en] .pill{padding-inline:7px;font-size:12.5px}
+html[lang=en] #types{flex-wrap:wrap;row-gap:6px}
+html[lang=en] .listhead{letter-spacing:.4px}
+html[lang=en] .bottom .btn{white-space:nowrap}
+html[lang=en] .bottom .dim{max-width:360px}
+html[lang=en] ol li{line-height:1.58}
+html[lang=en] .introbar a{white-space:nowrap}
+html[lang=en] .panel{min-width:0;overflow-wrap:anywhere}
+html[lang=en] #task{min-height:132px}
+
+@media(max-width:1100px){.github{display:none}.actions{gap:10px}nav{gap:16px}.brand{font-size:18px}}
+@media(min-width:791px) and (max-width:990px){.top{height:auto;min-height:74px;flex-wrap:wrap;gap:0}.top nav{gap:12px}.actions{gap:9px}.actions .btn.white{padding:7px 10px}.languages button{padding:4px 6px}.actions button,nav button{font-size:13px}.brand{font-size:17px;gap:6px}.brand b{font-size:22px}.actions .hide{display:none}html[lang=en] .pill{font-size:12px;padding-inline:5px}}
+@media(max-width:790px){.top .actions{gap:9px}.languages button{padding:3px 8px;min-height:28px}.top nav button{min-height:42px}.actions .hide{display:none}.introbar small{display:none}html[lang=en] #task{min-height:160px}html[lang=en] .tagline .quicklinks{width:100%;justify-content:space-between}.languages{padding:2px}.top nav{justify-content:flex-start;gap:26px}}
+@media(max-width:520px){.top{display:grid;grid-template-columns:1fr auto;gap:0 6px}.top .actions{display:contents}.top .brand{grid-column:1;grid-row:1}.languages{grid-row:1;grid-column:2;justify-self:end}.top nav{grid-column:1 / -1;grid-row:2;gap:18px}.top nav button{font-size:13px}.actions .btn.white{display:none}.actions #download{grid-column:2;grid-row:2;justify-self:end;z-index:1}.top .actions #download{font-size:12px}.introbar{font-size:12px}.actions #download svg{display:inline}.introbar .open-mobile{display:inline-flex;white-space:nowrap;margin-top:4px}.introbar .more{display:flex;flex-direction:column;align-items:end}.quicklinks{gap:9px}}
+@media(min-width:521px){.open-mobile{display:none}}
+@media(max-width:370px){.top nav{gap:10px}.top nav button{font-size:12px}.actions #download svg{display:none}html[lang=en] .pill{padding-inline:5px;font-size:12px}#detail{padding-inline:15px}.filters{padding-inline:9px}}
 </style>
 <header id="head"><div class="wrap top">
-<div class="brand"><span class="logo"><svg width="27" height="27" viewBox="0 0 30 30" fill="none" aria-hidden="true"><path d="M4 23V8l11 9L26 8v15" stroke="#e0f3cc" stroke-width="2.7" stroke-linejoin="round"/><path d="m4 5 11 9L26 5" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/></svg></span><span><b>Muse</b> 技能库</span></div>
-<nav aria-label="栏目"><button data-tab="library" aria-current="true">技能卡片</button><button data-tab="flow">组合用法</button><button data-tab="resources">精选资源</button></nav>
-<div class="actions"><a class="github" target="_blank" rel="noopener noreferrer" href="https://github.com/DegeninBtc/muse-skills">GitHub ↗</a><button class="link" id="download"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载<span class="hide">手册</span> .md</button><a class="btn white" target="_blank" rel="noopener noreferrer" href="https://muse.ai/">打开 Muse ↗</a></div>
+<div class="brand"><span class="logo"><svg width="27" height="27" viewBox="0 0 30 30" fill="none" aria-hidden="true"><path d="M4 23V8l11 9L26 8v15" stroke="#e0f3cc" stroke-width="2.7" stroke-linejoin="round"/><path d="m4 5 11 9L26 5" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/></svg></span><span><b>Muse</b> <span data-i18n="brand"></span></span></div>
+<nav aria-label=""><button data-tab="library" aria-current="true" data-i18n="cards"></button><button data-tab="flow" data-i18n="flows"></button><button data-tab="resources" data-i18n="resources"></button></nav>
+<div class="actions">
+<div class="languages" role="group" id="languages">
+<button lang="zh-CN" data-lang="zh">中文</button><button lang="en" data-lang="en">English</button>
+</div><a class="github" target="_blank" rel="noopener noreferrer" href="https://github.com/DegeninBtc/muse-skills">GitHub ↗</a><button class="link" id="download"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span class="hide" data-i18n="download"></span>.md</button><a class="btn white" target="_blank" rel="noopener noreferrer" href="https://muse.ai/" data-i18n="open"></a></div>
 </div></header>
 <main class="wrap">
-<div class="introbar"><span><strong>20 个中文工作流 <small> · 非官方</small></strong>选一张卡，修改示例，复制到 Muse 对话里。</span><a href="https://github.com/DegeninBtc/muse-skills/releases/latest" target="_blank" rel="noopener noreferrer">离线下载 ↗</a></div>
+<div class="introbar"><span><strong><span data-i18n="headline"></span><small> · <span data-i18n="unofficial"></span></small></strong> <span data-i18n="instruction"></span></span><span class="more"><a href="https://github.com/DegeninBtc/muse-skills/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="offline"></a><a class="open-mobile" target="_blank" rel="noopener noreferrer" href="https://muse.ai/" data-i18n="open"></a></span></div>
 <section id="library" class="view"><aside class="box" id="side">
-<div class="filters"><label class="field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" placeholder="搜索技能、编号或平台" aria-label="搜索技能、编号或平台"></label><div id="types"></div></div>
+<div class="filters"><label class="field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" placeholder="" aria-label=""></label><div id="types"></div></div>
 <div id="list"></div></aside>
 <article class="box" id="detail"></article></section>
 <section id="flow" class="view" hidden></section>
 <section id="resources" class="view" hidden></section>
 </main>
-<footer class="wrap"><span><a href="https://github.com/DegeninBtc/muse-skills" target="_blank" rel="noopener noreferrer">GitHub · DegeninBtc/muse-skills</a>　·　非官方项目</span><span>下载 HTML 可离线使用。输入在本页处理，刷新后清除。收藏保存在当前浏览器。</span></footer>
+<footer class="wrap"><span><a href="https://github.com/DegeninBtc/muse-skills" target="_blank" rel="noopener noreferrer">GitHub · DegeninBtc/muse-skills</a> · <span data-i18n="unofficial"></span></span><span data-i18n="privacy"></span></footer>
 <div id="notice" role="status" aria-live="polite"></div>
-<dialog id="manual"><div class="row"><strong>请手动复制以下内容</strong><button id="close" class="link">关闭</button></div><textarea readonly aria-label="待复制内容"></textarea></dialog>
+<dialog id="manual"><div class="row"><strong data-i18n="manual"></strong><button id="close" class="link" data-i18n="close"></button></div><textarea readonly aria-label=""></textarea></dialog>
 <script>
-const data=__DATA__;
-const {cards,flows,packs,sources,mdtext}=data;
+const library=__DATA__;
+const baseURL='https://degeninbtc.github.io/muse-skills/';
+const langKey='muse-skills-language';
+const builtFor=document.documentElement.lang==='en'?'en':'zh';
+const online=location.protocol==='https:'||location.protocol==='http:';
+const root=new URL(builtFor==='en'?'../':'./',location.href);
+function initialLanguage(){
+ const query=new URLSearchParams(location.search).get('lang');
+ if(query==='zh'||query==='en')return query;
+ if(online ? location.pathname.replace(/index\.html$/,'').endsWith('/en/') : builtFor==='en')return 'en';
+ try{const saved=localStorage.getItem(langKey);if(saved==='zh'||saved==='en')return saved}catch{}
+ return /^en(?:-|$)/i.test(navigator.language)?'en':'zh';
+}
+let lang=initialLanguage();
+let {cards,flows,packs,sources,mdtext,intro,ui}=library[lang];
+function applyLanguage(){
+ ({cards,flows,packs,sources,mdtext,intro,ui}=library[lang]);
+ document.documentElement.lang=lang==='en'?'en':'zh-CN';
+ document.title=ui.title;
+ document.querySelector('meta[name="description"]').content=ui.description;
+ document.querySelectorAll('[data-i18n]').forEach(n=>n.textContent=ui[n.dataset.i18n]);
+ document.querySelectorAll('[data-lang]').forEach(n=>n.setAttribute('aria-pressed',String(lang===n.dataset.lang)));
+ document.querySelector('nav').setAttribute('aria-label',ui.nav);
+ el('languages').setAttribute('aria-label',ui.language);
+ el('search').placeholder=ui.search;
+ el('search').setAttribute('aria-label',ui.search);
+ el('download').setAttribute('aria-label',ui.download+' (.md)');
+ el('manual').querySelector('textarea').setAttribute('aria-label',ui.copyText);
+}
+function changeLanguage(next){
+ try{localStorage.setItem(langKey,next)}catch{}
+ if(next!==lang){
+ lang=next;
+ // Keep user edits in memory. Untouched examples follow the selected language.
+ const y=el('list').scrollTop;
+ applyLanguage();
+ clearTimeout(timer);el('notice').textContent='';
+ drawList();drawDetail();drawFlows();drawResources();
+ el('list').scrollTop=y;
+ }
+ if(online){
+  const url=new URL(lang==='en'?'en/':'',root);
+  url.search=location.search;
+  if(lang==='zh')url.searchParams.set('lang','zh');else url.searchParams.delete('lang');
+  url.hash=location.hash;
+  try{history.replaceState(null,'',url)}catch{}
+ }
+}
 const el=id=>document.getElementById(id);
 const escapeText=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const byID=id=>cards.find(c=>c.id===id);
@@ -180,7 +253,7 @@ const badge=id=>'<span class="code '+id[0]+'">'+id+'</span>';
 const jump=id=>'<button class="code '+id[0]+'" title="'+escapeText(byID(id).name)+'" data-jump="'+id+'">'+id+'</button>';
 const source=k=>'<a '+newTab+' href="'+sources[k].url+'">'+escapeText(sources[k].name)+' ↗</a>';
 const toast=s=>{clearTimeout(timer);el('notice').textContent=s;timer=setTimeout(()=>el('notice').textContent='',2700)};
-async function copy(text,success='已复制完整指令，可粘贴到 Muse 对话中'){
+async function copy(text,success=ui.copied){
  let done=false;
  try{await navigator.clipboard.writeText(text);done=true}catch{}
  if(!done){let ta=document.createElement('textarea');ta.value=text;ta.style.cssText='position:fixed;top:0;opacity:0';document.body.append(ta);ta.select();try{done=document.execCommand('copy')}catch{}ta.remove()}
@@ -195,40 +268,43 @@ function show(tab){
  window.scrollTo(0,0);
 }
 function drawList(){
- el('types').innerHTML=Object.entries({A:'全部',V:'视频',C:'运营',R:'调研',F:'收藏'}).map(([key,v])=>'<button class="pill '+(key===filter?'active':'')+'" data-cat="'+key+'" aria-pressed="'+(key===filter)+'">'+v+'</button>').join('');
+ el('types').innerHTML=Object.entries(ui.filters).map(([key,v])=>'<button class="pill '+(key===filter?'active':'')+'" data-cat="'+key+'" aria-pressed="'+(key===filter)+'">'+v+'</button>').join('');
  let word=el('search').value.toLowerCase().trim(),last='',html='';
- const matched=cards.filter(c=> (filter==='A'||filter===c.id[0]||filter==='F'&&favorites.has(c.id))&&[c.id,c.cat,c.slug,c.name,c.desc,c.need,c.example,c.body,...c.refs.map(k=>sources[k].name)].join(' ').toLowerCase().includes(word));
+ const matched=cards.filter((c,i)=> (filter==='A'||filter===c.id[0]||filter==='F'&&favorites.has(c.id))&&Object.values(library).some(l=>{const item=l.cards[i];return [item.id,item.cat,item.slug,item.name,item.desc,item.need,item.example,item.body,...item.refs.map(k=>l.sources[k].name)].join(' ').toLowerCase().includes(word)}));
  for(let c of matched){
  if(last!==c.cat){last=c.cat;html+='<div class="listhead">'+c.cat+' &nbsp; '+matched.filter(v=>v.cat===last).length+'</div>'}
  html+='<button data-id="'+c.id+'" class="item '+(c.id===selected?'active':'')+'" aria-pressed="'+(c.id===selected)+'">'+badge(c.id)+'<span>'+c.name+'</span></button>'}
- el('list').innerHTML=html||'<div class="empty">'+(filter==='F'&&!favorites.size?'还没有收藏。点卡片右上角的星标添加。':'没有匹配的技能。可以试试“分镜”“小红书”或“竞品”。')+'</div>';
+ el('list').innerHTML=html||'<div class="empty">'+(filter==='F'&&!favorites.size?ui.noSaved:ui.noMatches)+'</div>';
  return matched;
 }
-function buildPrompt(c,task){return '请按以下流程完成「'+c.name+'」。\n我的任务：'+task+'\n\n'+c.body.split('\n').map((s,i)=>(i+1)+'. '+s).join('\n')+'\n\n交付前自检：'+c.check}
+function buildPrompt(c,task){
+ const steps=c.body.split('\n').map((s,i)=>(i+1)+'. '+s).join('\n');
+ return [ui.prompt.replace('{name}',c.name),ui.taskLabel+'\n'+task,steps,ui.checkLabel+'\n'+c.check].join('\n\n');
+}
 function changeFilter(){
  let results=drawList();el('list').scrollTop=0;
  if(results.length&&!results.some(x=>x.id===selected)){selected=results[0].id;drawList();drawDetail();writeRoute(selected,true)}
 }
 function drawDetail(){
  const c=byID(selected),saved=favorites.has(c.id);
- const tips={'V03':'0–4 秒，低机位跟随纸船向右漂。4–9 秒，船头滑上卡在沟口的落叶，水流将叶柄顶离石缝。9–15 秒，俯拍落叶托船越过浅水洼。三段只保留雨声。','C06':'A 每千次播放有 40 次收藏，B 有 60 次。A 收藏总数更多，B 按指定指标表现更好。合计 128 ÷ 2800 × 1000 ≈ 45.71 次。样本不足以解释原因。','R03':'单次生成的片段和多段拼接成片应分开核查。Meta 的产品公告写明 Muse Video 2 单段最长 30 秒。它无法证明所有账号的免费额度，也没有保证角色永远一致。'};
- el('detail').innerHTML='<div class="tagline"><span class="flag">'+badge(c.id)+c.cat+'</span><div class="quicklinks"><button id="mobile-nav" class="link">返回目录</button><button class="link" id="share">复制链接</button><button class="link fav '+(saved?'saved':'')+'" aria-pressed="'+saved+'" id="save">'+star(saved)+(saved?'已收藏':'收藏')+'</button></div></div><h1>'+c.name+'</h1><p class="dim">'+c.desc+'</p>'+
- '<div class="inputbox"><div class="row"><label for="task">任务与素材</label><div class="quicklinks"><button id="example" class="link">恢复示例</button><button class="link" id="clear">清空</button></div></div><textarea id="task" rows="3" placeholder="'+escapeText(c.need)+'"></textarea><p class="hint">可改写示例。需要准备的材料包括'+c.need+'。</p></div>'+
- '<div class="row"><strong>执行步骤</strong><span class="sub">随任务一起复制</span></div><ol>'+c.body.split('\n').map(s=>'<li>'+escapeText(s)+'</li>').join('')+'</ol>'+
- '<div class="check"><b>验收</b>'+escapeText(c.check)+'</div>'+
- (tips[c.id]?'<details><summary>查看示例结果</summary><p>'+tips[c.id]+'</p></details>':'')+
- '<div class="bottom"><button class="btn" id="copy">'+copyIcon+'复制完整指令</button><span class="dim small">在 Muse 中粘贴，所需附件另行上传。</span></div>'+
- '<div class="refs">延伸阅读 '+c.refs.map(source).join('')+'</div>';
- let ta=el('task');ta.value=drafts[c.id]??c.example;ta.oninput=()=>drafts[c.id]=ta.value;
+ const tips=ui.tips;
+ el('detail').innerHTML='<div class="tagline"><span class="flag">'+badge(c.id)+c.cat+'</span><div class="quicklinks"><button id="mobile-nav" class="link">'+ui.back+'</button><button class="link" id="share">'+ui.share+'</button><button class="link fav '+(saved?'saved':'')+'" aria-pressed="'+saved+'" id="save">'+star(saved)+(saved?ui.saved:ui.save)+'</button></div></div><h1>'+c.name+'</h1><p class="dim">'+c.desc+'</p>'+
+ '<div class="inputbox"><div class="row"><label for="task">'+ui.task+'</label><div class="quicklinks"><button id="example" class="link">'+ui.example+'</button><button class="link" id="clear">'+ui.clear+'</button></div></div><textarea id="task" rows="3" placeholder="'+escapeText(c.need)+'"></textarea><p class="hint">'+escapeText(ui.hint.replace('{need}',c.need))+'</p></div>'+
+ '<div class="row"><strong>'+ui.steps+'</strong><span class="sub">'+ui.included+'</span></div><ol>'+c.body.split('\n').map(s=>'<li>'+escapeText(s)+'</li>').join('')+'</ol>'+
+ '<div class="check"><b>'+ui.check+'</b>'+escapeText(c.check)+'</div>'+
+ (tips[c.id]?'<details><summary>'+ui.result+'</summary><p>'+tips[c.id]+'</p></details>':'')+
+ '<div class="bottom"><button class="btn" id="copy">'+copyIcon+ui.copy+'</button><span class="dim small">'+ui.paste+'</span></div>'+
+ '<div class="refs">'+ui.links+' '+c.refs.map(source).join('')+'</div>';
+ let ta=el('task');ta.value=drafts[c.id]??c.example;ta.oninput=()=>{if(ta.value===c.example)delete drafts[c.id];else drafts[c.id]=ta.value};
  el('example').onclick=()=>{ta.value=c.example;ta.oninput();ta.focus()};
  el('clear').onclick=()=>{ta.value='';ta.oninput();ta.focus()};
- el('share').onclick=()=>copy('https://degeninbtc.github.io/muse-skills/#'+c.id,'已复制这张卡的公开链接，不含你的输入');
+ el('share').onclick=()=>copy(baseURL+(lang==='en'?'en/':'?lang=zh')+'#'+c.id,ui.shared);
  el('save').onclick=()=>{
  if(favorites.has(c.id))favorites.delete(c.id);else favorites.add(c.id);
- try{localStorage.setItem('muse-library-favs1',JSON.stringify([...favorites]))}catch{toast('当前浏览器仅在本页打开期间保留收藏')}
+ try{localStorage.setItem('muse-library-favs1',JSON.stringify([...favorites]))}catch{toast(ui.noStorage)}
  drawList();drawDetail();el('save').focus({preventScroll:true})
  };
- el('copy').onclick=()=>{if(!ta.value.trim()){toast('请填写任务或恢复示例');ta.focus();return}copy(buildPrompt(c,ta.value.trim()))};
+ el('copy').onclick=()=>{if(!ta.value.trim()){toast(ui.empty);ta.focus();return}copy(buildPrompt(c,ta.value.trim()))};
  el('mobile-nav').onclick=()=>el('side').scrollIntoView({block:'start'});
 }
 function select(id){
@@ -238,15 +314,15 @@ function select(id){
  else if(el('detail').getBoundingClientRect().top<10)el('detail').scrollIntoView({block:'start'});
 }
 function drawFlows(){
- el('flow').innerHTML='<div class="intro"><h1>把技能连起来用</h1><p class="dim">点编号查看单项。复制组合指令时会带上完整流程，无需上传手册。请在发送前换成自己的任务。</p></div><div class="grid">'+flows.map((f,i)=>'<div class="panel box"><h2>'+f.name+'</h2><div class="line">'+f.ids.map(jump).join(' → ')+'</div><p class="dim">'+f.text+'</p><p>'+f.ask+'</p><button data-flow="'+i+'" class="btn">'+copyIcon+'复制组合指令</button></div>').join('')+'</div>'+
- '<div class="box note"><h2>整套上传后，也可以只说编号</h2><p>点击上方“下载 .md”，把文件作为附件发给 Muse。'+source('files')+' 介绍了可读文件类型。编号是手册索引，不需要安装。</p><p>例如，“'+data.intro+'”</p><p>视频任务先出方案。看过提示词后，需要试拍时可以追加“按已确认的第一个镜头只生成一版，保留原始素材。当前账号若无法生成，请给我能复制到其他视频工具的提示词。”</p></div>';
+ el('flow').innerHTML='<div class="intro"><h1>'+ui.combine+'</h1><p class="dim">'+ui.flowHelp+'</p></div><div class="grid">'+flows.map((f,i)=>'<div class="panel box"><h2>'+f.name+'</h2><div class="line">'+f.ids.map(jump).join(' → ')+'</div><p class="dim">'+f.text+'</p><p>'+f.ask+'</p><button data-flow="'+i+'" class="btn">'+copyIcon+ui.copyFlow+'</button></div>').join('')+'</div>'+
+ '<div class="box note"><h2>'+ui.byId+'</h2><p>'+ui.upload.replace('{link}',source('files'))+'</p><p>'+ui.try.replace('{intro}',intro)+'</p><p>'+ui.videoTip+'</p></div>';
 }
 function drawResources(){
- let html='<div class="intro"><h1>第三方技能与官方指南</h1><p class="dim">从 '+source('collection')+' v1.0.0 的三个包中挑出 12 项。下方是包内目录名，编号可跳到配套的中文流程。</p></div><div class="grid">';
- for(let p of packs) html+='<div class="panel box"><h2>'+p.title+'</h2><p class="hint">'+p.key+'</p>'+p.items.map(([n,d,i])=>'<div class="ext"><code>'+n+'</code><div class="dim">'+jump(i)+' '+d+'</div></div>').join('')+'<a '+newTab+' class="btn white" href="'+p.url+'">下载第三方原包 · '+p.count+' 项 ZIP ↗</a></div>';
- html+='</div><div class="note box">上面的 ZIP 由社区维护，含未在 Muse 中试运行的内容。按需解压，先看 SKILL.md、授权与依赖。只想试用时，复制步骤到对话即可。下面的开发者案例可用来学习提示词，账号功能与额度以实际界面为准。</div>';
+ let html='<div class="intro"><h1>'+ui.guides+'</h1><p class="dim">'+ui.resourceHelp.replace('{link}',source('collection'))+'</p></div><div class="grid">';
+ for(let p of packs) html+='<div class="panel box"><h2>'+p.title+'</h2><p class="hint">'+p.key+'</p>'+p.items.map(([n,d,i])=>'<div class="ext"><code>'+n+'</code><div class="dim">'+jump(i)+' '+d+'</div></div>').join('')+'<a '+newTab+' class="btn white" href="'+p.url+'">'+ui.zip.replace('{count}',p.count)+'</a></div>';
+ html+='</div><div class="note box">'+ui.resourceNote+'</div>';
  for(let g of [...new Set(Object.values(sources).map(s=>s.group))]){
- if(g==='社区合集')continue;
+ if(g===sources.collection.group)continue;
  html+='<section class="set"><h2>'+g+'</h2><div class="listlinks">'+Object.values(sources).filter(s=>s.group===g).map(s=>'<div class="box reference">'+source(s.key)+'<p class="dim">'+s.desc+'</p></div>').join('')+'</div></section>'}
  el('resources').innerHTML=html;
 }
@@ -254,18 +330,19 @@ el('search').oninput=changeFilter;
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  const d=b.dataset;
+ if(d.lang)changeLanguage(d.lang);
  if(d.tab)show(d.tab);
  if(d.cat){filter=d.cat;changeFilter()}
  if(d.id)select(d.id);
  if(d.jump){filter='A';el('search').value='';selected=d.jump;show('library');select(d.jump);const x=document.querySelector('.item.active');if(x)el('list').scrollTop=Math.max(0,x.offsetTop-el('list').offsetTop-80)}
  if(d.flow!==undefined){
  let f=flows[Number(d.flow)];
- copy(f.ask+'\n只按上述要求依次执行，后续步骤所需素材尚未到位时，先交付已完成部分。\n\n'+f.ids.map(id=>{let c=byID(id);return c.id+' '+c.name+'\n'+c.body+'\n验收：'+c.check}).join('\n\n'))
+ copy([f.ask,ui.flowPrompt,...f.ids.map(id=>{let c=byID(id);return [c.id+' '+c.name,c.body,ui.check+' — '+c.check].join('\n')})].join('\n\n'))
  }
 });
 el('download').onclick=()=>{
  const url=URL.createObjectURL(new Blob([mdtext],{type:'text/markdown;charset=utf-8'}));
- const a=document.createElement('a');a.href=url;a.download='Muse-技能手册.md';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);
+ const a=document.createElement('a');a.href=url;a.download=ui.downloadName;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);
 };
 let readingHash=false;
 function writeRoute(id,replace=false){
@@ -284,7 +361,11 @@ function readRoute(){
   if(byID(id)&&matchMedia('(max-width:790px)').matches)el('detail').scrollIntoView({block:'start'});
  }finally{readingHash=false}
 }
+window.addEventListener('popstate',()=>{
+ const next=initialLanguage();
+ if(next!==lang){lang=next;applyLanguage();drawFlows();drawResources();readRoute()}
+});
 window.addEventListener('hashchange',readRoute);
-drawFlows();drawResources();readRoute();
+applyLanguage();drawFlows();drawResources();readRoute();
 </script>
 </html>

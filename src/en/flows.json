@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Plan a product video",
+    "ids": [
+      "V01",
+      "V08",
+      "C02"
+    ],
+    "text": "Start with one continuous shot. Review the footage, fix any issues, then use a few key frames to illustrate a post.",
+    "ask": "Use V01 to plan a 10-second vertical product demo in 9:16. Match the product in my uploaded photo. Show one detail through a single visible action. Give me just the prompt for now. Once I share the test clip, use V08 to diagnose any issues. Then use C02 to draft a Xiaohongshu post."
+  },
+  {
+    "name": "Turn research into posts",
+    "ids": [
+      "R01",
+      "R03",
+      "C04"
+    ],
+    "text": "Find original sources, check claims that are easy to overstate, then adapt the material for each platform.",
+    "ask": "Use R01 to research how a solo creator can make a 45-second product demo in Muse. Use R03 to verify claims about clip length, cost, and who has access. Then use C04 to draft an illustrated Xiaohongshu post and a 20-second spoken script. Keep the source links. Leave both as drafts."
+  },
+  {
+    "name": "Plan next week’s content",
+    "ids": [
+      "C06",
+      "C05",
+      "C01"
+    ],
+    "text": "Compare results on the same basis, look for clues in real comments, and choose topics you can cover with the resources you have.",
+    "ask": "Use C06 to review the analytics I uploaded, with saves per 1,000 views as the primary metric. Use C05 to analyze the anonymized comments. Then use C01 to propose topics for two videos and one illustrated post next week. List any extra shots I need. If there are no comments, skip C05 and leave audience reactions unknown."
+  }
+]

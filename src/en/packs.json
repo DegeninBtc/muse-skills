@@ -1,0 +1,86 @@
+[
+  {
+    "title": "Video and sound",
+    "key": "art-image-video-audio",
+    "count": 32,
+    "url": "https://github.com/muse-skill-collection/muse-skills-collection/releases/download/v1.0.0/muse-skills-art-image-video-audio-20261122.zip",
+    "items": [
+      [
+        "storyboard-previsualization",
+        "Turn a script into a shot-by-shot storyboard and spot missing shots before filming.",
+        "V03"
+      ],
+      [
+        "cinematic-shot-direction",
+        "Guide the viewer’s attention with framing, camera placement, and movement.",
+        "V01"
+      ],
+      [
+        "character-design-continuity",
+        "Keep original characters consistent and spot changes in their appearance across shots.",
+        "V04"
+      ],
+      [
+        "sound-design-foley",
+        "Match Foley, ambient sound, and audio transitions to the action.",
+        "V07"
+      ]
+    ]
+  },
+  {
+    "title": "Content and social media",
+    "key": "social-media-and-content",
+    "count": 34,
+    "url": "https://github.com/muse-skill-collection/muse-skills-collection/releases/download/v1.0.0/muse-skills-social-media-and-content-20261122.zip",
+    "items": [
+      [
+        "cn-content-matrix",
+        "Adapt one idea for several Chinese platforms. The pack omits the original validation script.",
+        "C04"
+      ],
+      [
+        "ai-video-to-shorts-repurposing-engine",
+        "Rework long-form material into vertical shorts that stand on their own.",
+        "V09"
+      ],
+      [
+        "thumbnail-design",
+        "Design video thumbnails with a single focal point that stays clear on a phone.",
+        "C02"
+      ],
+      [
+        "viral-reverse-engineering",
+        "Turn patterns in top-performing posts into hypotheses you can test.",
+        "C06"
+      ]
+    ]
+  },
+  {
+    "title": "Research and documents",
+    "key": "knowledge-and-formats",
+    "count": 35,
+    "url": "https://github.com/muse-skill-collection/muse-skills-collection/releases/download/v1.0.0/muse-skills-knowledge-and-formats-20261122.zip",
+    "items": [
+      [
+        "content-research-writer",
+        "Research a topic, build an outline, and add citations alongside the relevant claims.",
+        "R01"
+      ],
+      [
+        "doc-coauthoring",
+        "Draft and refine reports, proposals, and decision documents in stages.",
+        "R04"
+      ],
+      [
+        "csv-data-summarizer",
+        "Check data distributions and outliers. The pack omits the original analysis script, so automated charting requires a separate setup.",
+        "C06"
+      ],
+      [
+        "humanizer",
+        "Remove formulaic phrasing while preserving the writer’s voice and the limits of the evidence.",
+        "C03"
+      ]
+    ]
+  }
+]

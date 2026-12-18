@@ -1,10 +1,12 @@
-# Muse 中文技能库
+# Muse 技能库 · Muse Skill Library
 
-**[在线使用](https://degeninbtc.github.io/muse-skills/) · [完整手册](Muse-Skills.md) · [下载离线版和独立技能](https://github.com/DegeninBtc/muse-skills/releases/latest)**
+**[中文网页](https://degeninbtc.github.io/muse-skills/?lang=zh) · [English site](https://degeninbtc.github.io/muse-skills/en/) · [English guide](Muse-Skills-EN.md) · [完整手册](Muse-Skills.md) · [下载离线版和独立技能](https://github.com/DegeninBtc/muse-skills/releases/latest)**
 
 [![Muse 中文技能库，20 个可直接复制的工作流。纸船与落叶，15 秒分镜示例。](docs/assets/cover.png)](https://degeninbtc.github.io/muse-skills/#V03)
 
-为 [Meta Muse](https://muse.ai/) 整理的 **20 个中文工作流**。每张卡都有示例、执行步骤和验收标准。无需安装，改好示例，点「复制完整指令」，粘贴进 Muse 对话即可。
+为 [Meta Muse](https://muse.ai/) 整理的 **20 个中英双语工作流**。每张卡都有示例、执行步骤和验收标准。无需安装，改好示例，点「复制完整指令」，粘贴进 Muse 对话即可。
+
+**English** — [Open the English library](https://degeninbtc.github.io/muse-skills/en/) to browse the same 20 workflows. Edit the example, select “Copy full prompt” and paste it into Muse. Switch between 中文 and English at the top of the page without losing your draft.
 
 ## 先试一个 15 秒的故事
 
@@ -48,6 +50,8 @@
 
 ## 下载和复用
 
+[English guide](https://github.com/DegeninBtc/muse-skills/releases/latest/download/Muse-Skills-EN.md) · [English skills ZIP](https://github.com/DegeninBtc/muse-skills/releases/latest/download/muse-skills-en.zip) · [Bilingual offline page](https://github.com/DegeninBtc/muse-skills/releases/latest/download/muse-skills.html)
+
 | 文件 | 用法 |
 | --- | --- |
 | [Muse-Skills.md](https://github.com/DegeninBtc/muse-skills/releases/latest/download/Muse-Skills.md) | 作为附件发给 Muse，再说「请按附件中的 V03，把我的创意写成 15 秒分镜」。 |
@@ -60,9 +64,9 @@
 
 ## 隐私和维护
 
-网页在浏览器里处理输入，不接收 API 密钥，也不会替你发布内容。收藏在当前浏览器保存，编辑的文字刷新后清除。将指令和附件发送给其他服务前，请自行检查其中的私人信息。
+网页在浏览器里处理输入，不接收 API 密钥，也不会替你发布内容。收藏和语言偏好在当前浏览器保存，编辑的文字刷新后清除。将指令和附件发送给其他服务前，请自行检查其中的私人信息。
 
-编辑 [src/cards.json](src/cards.json) 中的工作流或 [src/page.html](src/page.html) 中的页面模板，使用 Python 3.10 或以上版本运行下方命令，即可重新生成网站、手册、技能文件和压缩包。无需安装第三方 Python 包。
+编辑 [中文工作流](src/cards.json)、[英文工作流](src/en/cards.json)或 [src/page.html](src/page.html) 中的页面模板，使用 Python 3.10 或以上版本运行下方命令，即可重新生成网站、手册、技能文件和压缩包。无需安装第三方 Python 包。
 
 ```sh
 python3 scripts/build.py
